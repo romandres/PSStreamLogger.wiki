@@ -8,7 +8,7 @@
 # Import the Module
 
 1. Open a new PowerShell session.
-2. Test
+2. Import the module.
    1. If you installed the module into a PowerShell Module Directory, type `Import-Module PSStreamLogger -PassThru` and confirm.
    1. If you did not install the module into a PowerShell Module Directory, type `Import-Module <PSStreamLoggerDirectory>\PSStreamLogger.psd1 -PassThru` and confirm.
 3. The module should be imported and because uf the `-PassThru` parameter the console should print out some information about the imported module like the version.
