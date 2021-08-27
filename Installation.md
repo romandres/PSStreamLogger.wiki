@@ -1,13 +1,11 @@
-# How to install the PSStreamLogger PowerShell Module?
-
-## Download and Installation
+# Download and Installation
 
 1. Download the [latest release](https://github.com/romandres/PSStreamLogger-PSModule/releases) of the edition of the PSStreamLogger you want to install.
 2. Unzip the contents into a new directory called `PSStreamLogger`.
 3. If you want to be able to import the module by just using it's name `PSStreamLogger` move the directory to a PowerShell Module directory else you can skip this step and later import the module using it's full path.
 3. On Windows it's possible the module's files get blocked so make sure to unblock the files before you try to load it.
 
-## Import the Module
+# Import the Module
 
 1. Open a new PowerShell session.
 2. Test
