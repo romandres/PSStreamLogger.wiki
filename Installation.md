@@ -1,9 +1,9 @@
 # Which edition to use?
 
 * Standard (**recommended edition**)  
-The standard edition of this module is based on .NET Standard 2.0 and will work on both PowerShell 7.x and Windows PowerShell 5.1. To use this version with Windows PowerShell 5.1 at least .NET Framework 4.7.2 must be installed.
+The standard edition of this module is based on .NET Standard 2.0 and will work on both PowerShell 7.x and Windows PowerShell 5.1. To use this edition with Windows PowerShell 5.1 at least .NET Framework 4.7.2 must be installed.
 * Full (Windows-only, based on the .NET Framework)  
-This edition of the module is based on .NET Framework 4.8 and will only work on Windows and Windows PowerShell 5.1. Only use this version if you need to log to the Windows EventLog using Windows PowerShell. Every other case, including logging to the Windows EventLog using PowerShell 7.x, works well with the standard version.
+This edition of the module is based on .NET Framework 4.8 and will only work on Windows and Windows PowerShell 5.1. Only use this edition if you need to log to the Windows EventLog using Windows PowerShell. Every other case, including logging to the Windows EventLog using PowerShell 7.x, works well with the standard edition.
 
 # Download and Installation
 
