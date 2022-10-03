@@ -8,6 +8,9 @@ Install-Module PSStreamLogger
 
 1. Open a new PowerShell session.
 2. Import the module.
-3. The module should be imported and because uf the `-PassThru` parameter the console should print out some information about the imported module like the version.
+
+```powershell
+Import-Module PSStreamLogger
+```
 
 🎉 You are now ready to use the PSStreamLogger!
